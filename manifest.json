@@ -1,6 +1,6 @@
 {
   "name": "Album Availability",
-  "description": "Album availability by region, world map, label and UPC. 繁體中文 · 简体中文 · English",
+  "description": "Album availability by region, world map, label and UPC.",
   "main": "album-availability.js",
   "preview": "preview.png",
   "readme": "README.md",
