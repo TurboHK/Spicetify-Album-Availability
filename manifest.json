@@ -4,5 +4,5 @@
   "main": "album-availability.js",
   "preview": "preview.png",
   "readme": "README.md",
-  "tags": ["album", "availability", "markets", "map", "UPC"]
+  "tags": ["album", "availability", "available", "unavailable", "enhancement", "map", "UPC"]
 }
