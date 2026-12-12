@@ -1,9 +1,16 @@
 # Album Availability
 
 View album availability by region, a world map, the label and UPC in Spotify.  
-繁體中文 · 简体中文 · English
 
 ![Album panel with sample data / 專輯面板示意圖 / 专辑面板示意图](preview.png)
+
+## English
+
+Reload Spotify. Scroll below an album’s tracks or right-click an album and choose **Album Availability** next to the globe. Hover over the map or a region code to see its name.
+
+The interface follows Spotify by default. Choose a language next to **Refresh** to save your preference on this device. Select **Follow Spotify** to switch back. Unsupported languages default to English.
+
+The map is bundled locally. Results are cached in memory for 30 minutes. When desktop data omits the region list or returns an empty one, the extension checks the public Spotify album page directly. If that fails, it can retry via Spicetify’s default proxy at `cors-proxy.spicetify.app`. The proxy receives the public album URL (including its ID) and standard connection information. Proxy requests omit account tokens, cookies and the referrer. To disable this fallback, set `allowSpicetifyProxy` to `false`.
 
 ## 繁體中文
 
@@ -20,14 +27,6 @@ View album availability by region, a world map, the label and UPC in Spotify.
 面板默认跟随 Spotify 语言。点击“刷新”旁的语言菜单即可切换，程序会在此设备上记住选择。选择“跟随 Spotify”可恢复自动切换。
 
 地图已内置，结果在内存中缓存 30 分钟。桌面版的地区列表缺失或为空时，扩展会直接核对 Spotify 公开专辑页。仅在读取失败时使用 Spicetify 默认代理。代理会收到公开专辑链接（含 ID）和常规连接信息，请求不含登录令牌、Cookie 或来源页网址。将脚本中的 `allowSpicetifyProxy` 设为 `false` 可停用代理。
-
-## English
-
-Reload Spotify. Scroll below an album’s tracks or right-click an album and choose **Album Availability** next to the globe. Hover over the map or a region code to see its name.
-
-The interface follows Spotify by default. Choose a language next to **Refresh** to save your preference on this device. Select **Follow Spotify** to switch back. Unsupported languages default to English.
-
-The map is bundled locally. Results are cached in memory for 30 minutes. When desktop data omits the region list or returns an empty one, the extension checks the public Spotify album page directly. If that fails, it can retry via Spicetify’s default proxy at `cors-proxy.spicetify.app`. The proxy receives the public album URL (including its ID) and standard connection information. Proxy requests omit account tokens, cookies and the referrer. To disable this fallback, set `allowSpicetifyProxy` to `false`.
 
 ## Credits
 
