@@ -1,6 +1,6 @@
 // NAME: Album Availability
 // AUTHOR: Adapted for Spicetify from pawllo01's Spotify Album Availability 1.6.1
-// DESCRIPTION: Album availability, world map, label and UPC · 繁體中文 / 简体中文 / English
+// DESCRIPTION: Album availability, world map, label and UPC · English / 繁體中文 / 简体中文
 // SOURCE: https://github.com/pawllo01/spotify-album-availability
 // VERSION: 1.3.0
 (() => {
