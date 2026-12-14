@@ -20,8 +20,18 @@
   const albumRoute = /(?:^|\/)album\/([A-Za-z0-9]{22})(?:[/?#]|$)/;
   const hostName = 'spice-album-availability';
 
-  const labels = { 'zh-Hant':'繁體中文', 'zh-Hans':'简体中文', en:'English' };
+  const labels = { en:'English', 'zh-Hant':'繁體中文', 'zh-Hans':'简体中文' };
   const messages = {
+    en: {
+      title:'Album Availability', language:'Language', auto:'Follow Spotify', close:'Close',
+      statuses:{yes:'Available', no:'Unavailable', other:'No data'},
+      map:'World map. Green means available, red means unavailable and gray means no data.',
+      label:'Label', search:'Search MusicBrainz', refresh:'Refresh', retry:'Retry',
+      loading:'Loading…', missing:'No region data', limited:'Rate limited', timeout:'Timed out',
+      login:'Sign in again', notFound:'Album not found', failed:'Lookup failed',
+      previous:'Showing previous results', stale:'Refresh failed. Showing previous results.',
+      seconds:n => 'Retry in ' + n + 's', minutes:n => 'Retry in ' + n + ' min'
+    },
     'zh-Hant': {
       title:'專輯上架地區', language:'介面語言', auto:'跟隨 Spotify', close:'關閉',
       statuses:{yes:'已上架', no:'未上架', other:'無資料'},
@@ -41,16 +51,6 @@
       login:'请重新登录', notFound:'找不到专辑', failed:'查询失败',
       previous:'显示上次结果', stale:'更新失败，显示上次结果',
       seconds:n => n + ' 秒后重试', minutes:n => n + ' 分钟后重试'
-    },
-    en: {
-      title:'Album Availability', language:'Language', auto:'Follow Spotify', close:'Close',
-      statuses:{yes:'Available', no:'Unavailable', other:'No data'},
-      map:'World map. Green means available, red means unavailable and gray means no data.',
-      label:'Label', search:'Search MusicBrainz', refresh:'Refresh', retry:'Retry',
-      loading:'Loading…', missing:'No region data', limited:'Rate limited', timeout:'Timed out',
-      login:'Sign in again', notFound:'Album not found', failed:'Lookup failed',
-      previous:'Showing previous results', stale:'Refresh failed. Showing previous results.',
-      seconds:n => 'Retry in ' + n + 's', minutes:n => 'Retry in ' + n + ' min'
     }
   };
 
